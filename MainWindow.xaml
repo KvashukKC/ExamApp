@@ -1,0 +1,16 @@
+﻿<Window x:Class="ExamApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ExamApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="200" Width="300">
+    <StackPanel Margin="20">
+    <!-- Кнопка 1: Пишет в лог -->
+    <Button Content="Сделать запись из Окна 1" Click="BtnWriteLog_Click" Margin="0,0,0,10" Height="40"/>
+
+    <!-- Кнопка 2: Открывает второе окно -->
+    <Button Content="Открыть Окно 2" Click="BtnOpenWindow2_Click" Height="40"/>
+    </StackPanel>
+</Window>
